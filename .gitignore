@@ -1,0 +1,41 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln.user
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.lock.json
+project.assets.json
+project.nuget.cache
+*.nuget.dgspec.json
+*.nuget.g.props
+*.nuget.g.targets
+packages/
+
+# Rider
+.idea/
+
+# Node.js
+node_modules/
+dist/
+build/
+tmp/
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Example files
+example.png
+index.html

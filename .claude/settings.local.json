@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(cmd /c \"taskkill /PID 61080 /F\")",
+      "Bash(cmd /c \"taskkill /PID 61080 /F 2>&1\")",
+      "Bash(npx vite:*)",
+      "Bash(curl -s \"http://localhost:3001/api/proxy?url=https://example.com\")",
+      "Bash(netstat -ano)",
+      "Bash(cmd.exe /c \"netstat -ano | findstr :3001\")",
+      "Bash(cmd.exe /c \"taskkill /PID 38924 /F\")"
+    ]
+  },
+      "mcpServers": {
+    "browser": {
+      "command": "node",
+      "args": ["server.js"],
+      "cwd": "C:/Users/cameron/source/repos/mcp-browser"
+    }
+  }
+  }
+}

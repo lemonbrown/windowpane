@@ -1,0 +1,59 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11619.145 insiders
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "app", "app", "{547E75E0-49BC-27F6-65D6-DF25CFFB661A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Windowpane.App", "src\app\Windowpane.App\Windowpane.App.csproj", "{674F26A3-4B18-F4F2-6107-BD36777C5105}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Windowpane.Plugin.ImageChest", "src\app\Windowpane.Plugin.ImageChest\Windowpane.Plugin.ImageChest.csproj", "{A1B2C3D4-E5F6-7890-ABCD-EF1234567891}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Windowpane.Plugin.Discord", "src\app\Windowpane.Plugin.Discord\Windowpane.Plugin.Discord.csproj", "{B2C3D4E5-F6A7-8901-BCDE-F12345678902}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Windowpane.Plugin.Discord.Tests", "src\app\Windowpane.Plugin.Discord.Tests\Windowpane.Plugin.Discord.Tests.csproj", "{C3D4E5F6-A7B8-9012-CDEF-123456789003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Windowpane.Plugin.AzureBlob", "src\app\Windowpane.Plugin.AzureBlob\Windowpane.Plugin.AzureBlob.csproj", "{6793AFF0-F661-E8FF-4896-9EBDCC3AF4A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{674F26A3-4B18-F4F2-6107-BD36777C5105}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{674F26A3-4B18-F4F2-6107-BD36777C5105}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{674F26A3-4B18-F4F2-6107-BD36777C5105}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{674F26A3-4B18-F4F2-6107-BD36777C5105}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567891}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567891}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567891}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567891}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2C3D4E5-F6A7-8901-BCDE-F12345678902}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2C3D4E5-F6A7-8901-BCDE-F12345678902}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2C3D4E5-F6A7-8901-BCDE-F12345678902}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2C3D4E5-F6A7-8901-BCDE-F12345678902}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3D4E5F6-A7B8-9012-CDEF-123456789003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3D4E5F6-A7B8-9012-CDEF-123456789003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3D4E5F6-A7B8-9012-CDEF-123456789003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3D4E5F6-A7B8-9012-CDEF-123456789003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6793AFF0-F661-E8FF-4896-9EBDCC3AF4A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6793AFF0-F661-E8FF-4896-9EBDCC3AF4A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6793AFF0-F661-E8FF-4896-9EBDCC3AF4A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6793AFF0-F661-E8FF-4896-9EBDCC3AF4A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{547E75E0-49BC-27F6-65D6-DF25CFFB661A} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{674F26A3-4B18-F4F2-6107-BD36777C5105} = {547E75E0-49BC-27F6-65D6-DF25CFFB661A}
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567891} = {547E75E0-49BC-27F6-65D6-DF25CFFB661A}
+		{B2C3D4E5-F6A7-8901-BCDE-F12345678902} = {547E75E0-49BC-27F6-65D6-DF25CFFB661A}
+		{C3D4E5F6-A7B8-9012-CDEF-123456789003} = {547E75E0-49BC-27F6-65D6-DF25CFFB661A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {60471E79-AD06-4B13-A787-FF0D57A03C96}
+	EndGlobalSection
+EndGlobal

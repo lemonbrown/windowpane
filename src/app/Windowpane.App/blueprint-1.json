@@ -1,0 +1,45 @@
+{
+  "steps": [
+    {
+      "id": "step_start",
+      "type": "page",
+      "label": "Start",
+      "url": "https://tcbscansonepiecechapter.com/",
+      "fields": {
+        "wphover": {
+          "selector": "#recent-posts-2 li",
+          "type": "list",
+          "fields": {
+            "a": {
+              "selector": "a",
+              "extract": "attr",
+              "attribute": "href"
+            }
+          },
+          "extract": "text",
+          "attribute": "href"
+        }
+      }
+    },
+    {
+      "id": "step_1774455394629_aum4",
+      "type": "follow",
+      "label": "wphover pages",
+      "from": {
+        "step": "step_start",
+        "list": "wphover",
+        "urlField": "a"
+      },
+      "sampleUrl": "https://tcbscansonepiecechapter.com/one-piece-chapter-1178/",
+      "fields": {
+        "pages": {
+          "selector": ".entry-content img",
+          "type": "list",
+          "fields": {},
+          "extract": "attr",
+          "attribute": "src"
+        }
+      }
+    }
+  ]
+}
